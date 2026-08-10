@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<title>Money Wheel</title>
+<link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <div class="app">
+    <header class="app-header">
+      <div class="brand">
+        <span class="brand-dot"></span>
+        <h1>Money Wheel</h1>
+      </div>
+      <div class="stat" id="itemCount">0 items</div>
+    </header>
+
+    <div id="toast" class="toast hidden"></div>
+
+    <div class="list-wrap">
+      <ul id="itemList" class="item-list"></ul>
+      <div id="emptyState" class="empty-state hidden">
+        <p>Your wishlist is empty.</p>
+        <p class="empty-sub">Browse a shop, then hit “Add This Page” below —
+        or right‑click any product/image on the web.</p>
+      </div>
+    </div>
+
+    <footer class="app-footer">
+      <button id="addBtn" class="btn btn-secondary">+ Add This Page</button>
+      <button id="spinBtn" class="btn btn-primary">🎡 Spin the Wheel</button>
+    </footer>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>

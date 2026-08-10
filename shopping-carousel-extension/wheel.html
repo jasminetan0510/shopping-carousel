@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<title>Money Wheel — Spin</title>
+<link rel="stylesheet" href="wheel.css" />
+</head>
+<body>
+  <div class="stage">
+    <button id="backBtn" class="back-btn" title="Back to list">←</button>
+    <h1 class="title">Spin for your reward</h1>
+
+    <div class="wheel-area">
+      <div class="pointer"></div>
+      <div id="wheel" class="wheel"></div>
+      <div id="hub" class="hub">SPIN</div>
+    </div>
+
+    <div id="emptyMsg" class="empty-msg hidden">
+      Your wishlist is empty — add some items first!
+    </div>
+
+    <canvas id="confettiCanvas"></canvas>
+
+    <div id="resultModal" class="modal hidden">
+      <div class="modal-card">
+        <div class="modal-msg" id="modalMsg"></div>
+        <img id="modalImg" class="modal-img" />
+        <div class="modal-title" id="modalTitle"></div>
+        <div class="modal-sub">
+          <span id="modalPrice" class="modal-price"></span>
+          <span id="modalBrand" class="modal-brand"></span>
+        </div>
+        <div class="modal-actions">
+          <a id="modalLink" href="#" target="_blank" class="btn btn-primary">View Item</a>
+          <button id="modalRemove" class="btn btn-secondary">Remove from List</button>
+        </div>
+        <button id="modalClose" class="modal-close">Spin again</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="wheel.js"></script>
+</body>
+</html>
